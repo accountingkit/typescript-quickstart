@@ -2,11 +2,18 @@
   "name": "accountingkit-typescript-quickstart",
   "private": true,
   "type": "module",
-  "engines": {"node": ">=24"},
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "start": "node --env-file-if-exists=.env quickstart.ts",
     "typecheck": "tsc --noEmit --strict --types node --module nodenext --target esnext quickstart.ts"
   },
-  "dependencies": {"@accountingkit/sdk": "^0.1.1"},
-  "devDependencies": {"@types/node": "^24.0.0", "typescript": "^6.0.0"}
+  "dependencies": {
+    "@accountingkit/sdk": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.0"
+  }
 }
