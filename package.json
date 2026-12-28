@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit --strict --types node --module nodenext --target esnext quickstart.ts"
   },
   "dependencies": {
-    "@accountingkit/sdk": "^0.2.0"
+    "@accountingkit/sdk": "0.3.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
